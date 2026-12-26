@@ -425,9 +425,14 @@ body {
   color: var(--color-floor-2);
 }
 
-.floor-badge[data-floor="34"] {
-  background: var(--color-floor-34-bg);
-  color: var(--color-floor-34);
+.floor-badge[data-floor="3"] {
+  background: var(--color-floor-3-bg);
+  color: var(--color-floor-3);
+}
+
+.floor-badge[data-floor="4"] {
+  background: var(--color-floor-4-bg);
+  color: var(--color-floor-4);
 }
 
 .empty-state {

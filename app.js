@@ -50,7 +50,11 @@
       g.floors.sort((a, b) => (FLOOR_ORDER.get(a) ?? 99) - (FLOOR_ORDER.get(b) ?? 99));
       g.searchBlob = normalize([g.name, ...g.aliases, ...g.categories, ...g.zones].join(" "));
       g.aliasNorms = g.aliases.map(normalize);
-      g.sourceLabel = g.sources.has("board+web") ? "Directory board and website" : "Directory board";
+      g.sourceLabel = g.sources.has("board+web")
+        ? "Directory board and website"
+        : g.sources.has("web")
+          ? "Official website"
+          : "Directory board";
       return g;
     })
     .sort((a, b) => a.name.localeCompare(b.name));
@@ -159,7 +163,7 @@
       const badge = document.createElement("span");
       badge.className = "floor-badge";
       badge.dataset.floor = fid;
-      badge.textContent = fid === "34" ? floor.label + " floors" : floor.label + " floor";
+      badge.textContent = floor.label + " floor";
       wrap.appendChild(badge);
     }
     return wrap;
@@ -311,7 +315,7 @@
 
     if (isAll) {
       directorySummaryTitle.textContent = "All floors";
-      directorySummaryText.textContent = items.length + " unique brands across 5 levels";
+      directorySummaryText.textContent = items.length + " unique brands across " + FLOORS.length + " levels";
     } else {
       const f = FLOOR_MAP.get(activeFloor);
       directorySummaryTitle.textContent = f.label + " floor";
