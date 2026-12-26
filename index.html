@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Millennium Floor Finder, Phoenix Mall of the Millennium</title>
+  <meta name="description" content="Search any brand at Phoenix Mall of the Millennium, Wakad, Pune to see the exact floor, category and zone.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top" aria-label="Millennium Floor Finder home">
+        <svg class="wordmark-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+          <path d="M8 15.5V8.5l4 4 4-4v7"></path>
+        </svg>
+        <span>Millennium</span>
+      </a>
+
+      <nav class="floor-nav" aria-label="Jump to floor directory">
+        <a href="#directory" data-jump-floor="G">Ground</a>
+        <a href="#directory" data-jump-floor="UG">Upper Ground</a>
+        <a href="#directory" data-jump-floor="1">First</a>
+        <a href="#directory" data-jump-floor="2">Second</a>
+        <a href="#directory" data-jump-floor="34">Third &amp; Fourth</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-shell">
+          <div class="hero-copy">
+            <h1 class="hero-title">Find any brand’s floor instantly</h1>
+            <p class="hero-lead">Search <span id="brand-count" class="num">315</span> stores mapped from the Phoenix Mall of the Millennium directory.</p>
+          </div>
+
+          <div class="search-glass">
+            <form id="search-form" class="search-form" role="search" autocomplete="off">
+              <label class="visually-hidden" for="brand-search">Search brand or category</label>
+              <div class="search-field">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7"></circle>
+                  <path d="m20 20-3.5-3.5"></path>
+                </svg>
+                <input
+                  id="brand-search"
+                  class="search-input"
+                  type="search"
+                  name="q"
+                  placeholder="Try Miniso, Zara, Apple, Croma or Starbucks"
+                  spellcheck="false"
+                  autofocus
+                >
+                <kbd id="search-kbd" class="search-kbd" aria-hidden="true">/</kbd>
+                <button id="search-clear" class="search-clear" type="button" aria-label="Clear search" hidden>
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 6 6 18"></path>
+                    <path d="m6 6 12 12"></path>
+                  </svg>
+                </button>
+              </div>
+              <button class="btn-primary" type="submit">Find floor</button>
+            </form>
+
+            <div class="quick-row" aria-label="Quick brand searches">
+              <span class="quick-label">Quick search</span>
+              <button class="chip" type="button" data-search-chip="Miniso">Miniso</button>
+              <button class="chip" type="button" data-search-chip="Zara">Zara</button>
+              <button class="chip" type="button" data-search-chip="Apple">Apple</button>
+              <button class="chip" type="button" data-search-chip="Croma">Croma</button>
+              <button class="chip" type="button" data-search-chip="Reliance Digital">Reliance Digital</button>
+              <button class="chip" type="button" data-search-chip="INOX">INOX</button>
+            </div>
+
+            <div id="results-area" class="results-area" hidden>
+              <p id="results-status" class="results-status" role="status" aria-live="polite"></p>
+              <ul id="results-list" class="results-list" aria-label="Matching stores"></ul>
+              <p id="empty-state" class="empty-state" hidden>No store matched that query. Try a shorter brand name, a spelling variant or browse the floor index below.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="directory-section" id="directory" aria-labelledby="directory-heading">
+      <div class="container">
+        <div class="directory-head">
+          <div>
+            <h2 id="directory-heading" class="directory-title">Browse by floor</h2>
+            <p class="directory-desc">Select a level to inspect every category or click any store name to highlight it above.</p>
+          </div>
+
+          <div id="floor-tabs" class="floor-tabs" role="tablist" aria-label="Mall floors"></div>
+        </div>
+
+        <div class="directory-glass">
+          <div class="directory-summary">
+            <h3 id="directory-summary-title" class="directory-summary-title">Ground floor</h3>
+            <p id="directory-summary-text" class="directory-summary-text">72 listed stores</p>
+          </div>
+
+          <div id="category-grid" class="category-grid"></div>
+          <noscript>
+            <p class="empty-state">Enable JavaScript to search brands interactively or filter by floor.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-note">Mapped from two Phoenix Mall of the Millennium (Wakad, Pune) kiosk directory board photos and cross-checked with publicly indexed store listings from mallofthemillennium.com. Some brands such as Zara, H&amp;M, Lifestyle and Levi’s span multiple levels. One partially glared First Floor Bridge to Luxury label is recorded as Bebe from board context.</p>
+      <a class="footer-link" href="https://www.mallofthemillennium.com/" target="_blank" rel="noopener noreferrer">Official mall site</a>
+    </div>
+  </footer>
+
+  <script src="./data/brands.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
