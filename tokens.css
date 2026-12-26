@@ -83,8 +83,10 @@
   --color-floor-1-bg: oklch(93.5% 0.038 66);
   --color-floor-2: oklch(41% 0.098 20);
   --color-floor-2-bg: oklch(93% 0.028 24);
-  --color-floor-34: oklch(41% 0.075 138);
-  --color-floor-34-bg: oklch(93% 0.034 138);
+  --color-floor-3: oklch(41% 0.075 138);
+  --color-floor-3-bg: oklch(93% 0.034 138);
+  --color-floor-4: oklch(39% 0.088 286);
+  --color-floor-4-bg: oklch(93% 0.026 286);
 
   --color-error: oklch(48% 0.16 25);
   --color-success: oklch(43% 0.105 152);
