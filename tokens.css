@@ -47,12 +47,14 @@
   --z-tooltip: 600;
 
   /* Atrium Glassmorphism palette (warm travertine stone + brushed jade-teal glass) */
-  --color-paper: oklch(95.2% 0.014 82);
-  --color-paper-2: oklch(91.5% 0.022 76);
-  --color-paper-3: oklch(85.5% 0.032 172);
-  --color-band-teal: oklch(78% 0.055 174);
-  --color-band-sand: oklch(88% 0.035 72);
-  --color-band-deep: oklch(31% 0.042 184);
+  --color-paper: oklch(93.8% 0.016 80);
+  --color-paper-2: oklch(86.5% 0.032 72);
+  --color-paper-3: oklch(78.5% 0.055 174);
+  --color-band-teal: oklch(54% 0.095 176);
+  --color-band-teal-light: oklch(72% 0.075 172);
+  --color-band-sand: oklch(82% 0.048 70);
+  --color-band-bronze: oklch(64% 0.078 62);
+  --color-band-deep: oklch(31% 0.048 184);
 
   --color-glass: oklch(98.5% 0.008 82);
   --color-glass-strong: oklch(99% 0.006 82);
